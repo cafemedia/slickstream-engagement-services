@@ -14,7 +14,7 @@
   "license": "MIT",
   "devDependencies": {},
   "dependencies": {
-    "@slickstream/guild-apis": "^1.27.11",
+    "@slickstream/guild-apis": "^1.50.99",
     "@slickstream/slickstream-os-common": "^2.0.0"
   }
 }
